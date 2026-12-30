@@ -1,0 +1,47 @@
+/* HTML: <div class="loader"></div> */
+.loader {
+  --w: 13ch;
+  font-weight: bold;
+  font-family: monospace;
+  font-size: 30px;
+  line-height: 1.4em;
+  letter-spacing: var(--w);
+  width: var(--w);
+  overflow: hidden;
+  white-space: nowrap;
+  color: #0000;
+  text-shadow:
+    calc(0 * var(--w)) 0 #fff,
+    calc(-1 * var(--w)) 0 #fff,
+    calc(-2 * var(--w)) 0 #fff,
+    calc(-3 * var(--w)) 0 #fff,
+    calc(-4 * var(--w)) 0 #fff,
+    calc(-5 * var(--w)) 0 #fff,
+    calc(-6 * var(--w)) 0 #fff,
+    calc(-7 * var(--w)) 0 #fff,
+    calc(-8 * var(--w)) 0 #fff,
+    calc(-9 * var(--w)) 0 #fff,
+    calc(-10 * var(--w)) 0 #fff,
+    calc(-11 * var(--w)) 0 #fff,
+    calc(-12 * var(--w)) 0 #fff;
+  animation: l20 2s infinite linear;
+}
+.loader:before {
+  content: "Professeur...";
+}
+
+@keyframes l20 {
+  7.69% { text-shadow: calc(0 * var(--w)) -10px #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  15.38% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) -10px #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  23.08% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) -10px #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  30.77% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) -10px #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  38.46% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) -10px #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  46.15% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) -10px #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  53.85% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) -10px #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  61.54% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) -10px #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  69.23% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) -10px #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  76.92% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) -10px #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  84.62% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) -10px #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) 0 #fff; }
+  92.31% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) -10px #fff, calc(-12 * var(--w)) 0 #fff; }
+  100% { text-shadow: calc(0 * var(--w)) 0 #fff, calc(-1 * var(--w)) 0 #fff, calc(-2 * var(--w)) 0 #fff, calc(-3 * var(--w)) 0 #fff, calc(-4 * var(--w)) 0 #fff, calc(-5 * var(--w)) 0 #fff, calc(-6 * var(--w)) 0 #fff, calc(-7 * var(--w)) 0 #fff, calc(-8 * var(--w)) 0 #fff, calc(-9 * var(--w)) 0 #fff, calc(-10 * var(--w)) 0 #fff, calc(-11 * var(--w)) 0 #fff, calc(-12 * var(--w)) -10px #fff; }
+}
