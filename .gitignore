@@ -26,3 +26,4 @@ dist-ssr
 # Vercel & local design artifacts
 .vercel
 .hallmark/
+.env*
